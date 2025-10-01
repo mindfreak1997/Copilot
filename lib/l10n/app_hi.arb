@@ -1,0 +1,18 @@
+{
+  "title": "Flutter डेमो होम पेज",
+  "@title": {
+    "description": "The application title shown on the home page",
+    "type": "text"
+  }
+  ,
+  "message": "आपने बटन को इतनी बार दबाया है:",
+  "@message": {
+    "description": "Label shown above the counter indicating how many times the button was pressed",
+    "type": "text"
+  },
+  "increment": "बढ़ाएँ",
+  "@increment": {
+    "description": "Tooltip for the increment FAB",
+    "type": "text"
+  }
+}

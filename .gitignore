@@ -1,0 +1,1 @@
+/build/\n.packages\n.dart_tool/\n.flutter-plugins\n.flutter-plugins-dependencies\n.pub-cache/\n.idea/\n.vscode/\n*.iml\n.local_settings.json\n/generated/\n
